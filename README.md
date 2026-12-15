@@ -18,5 +18,5 @@ Open `index.html` in a browser.
 3. In Settings → Pages, select Deploy from a branch, `main`, and `/ (root)`.
 4. Save and wait for GitHub Pages to publish.
 
-## Welcom
+## Welcome
 If you have landed here so please see and review it, Thank you for your time
