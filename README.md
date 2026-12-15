@@ -1,6 +1,6 @@
 # Anurag Kumar Poddar — Portfolio Website
 
-Made a website for me , so that it can show all my work and skills 
+I just Made a website for me , so that it can show all my work and skills 
 
 A responsive, dark navy portfolio built with HTML, CSS and vanilla JavaScript.
 
