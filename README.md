@@ -1,7 +1,5 @@
 # Anurag Kumar Poddar — Portfolio Website
 
-I just Made a website for me , so that it can show all my work and skills 
-
 A responsive, dark navy portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Included
@@ -18,5 +16,5 @@ Open `index.html` in a browser.
 3. In Settings → Pages, select Deploy from a branch, `main`, and `/ (root)`.
 4. Save and wait for GitHub Pages to publish.
 
-## Welcome
-If you have landed here so please see and review it, Thank you for your time
+## Before publishing
+Review all project details and add repository/demo links or dashboard screenshots where available. Company project descriptions are summaries; only publish client-approved, non-confidential screenshots or data.
